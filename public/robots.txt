@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brightsparkapps.pages.dev/sitemap.xml
